@@ -8,7 +8,7 @@
 
 A complete, single-MCU **harmonic waveform synthesizer**: up to **9 harmonics** of a **1 Hz – 1 kHz** fundamental, with independent **10 mV-step amplitude** and **1°-step phase** control, a **precomputed 4096-point dual-buffered wave table** stored in FRAM, a 12-bit SAC0 DAC running at **48 kHz**, a **7th-order Bessel low-pass filter**, a relay-switched **20 dB π-attenuator** (50 Ω matched) for clean 10 mV-level outputs, and an **offline-measured phase predistortion lookup table**.
 
-Built and verified as the 2026 spring Electronic Design Contest training task #13 (电赛培训任务 13，谐波信号合成器), sophomore year.
+Built and verified as the 2026 spring Electronic Design Contest training task, sophomore year.
 
 ---
 
