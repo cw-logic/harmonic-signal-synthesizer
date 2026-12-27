@@ -1,0 +1,38 @@
+# TI CCS / Eclipse build artifacts
+Debug/
+Release/
+*.obj
+*.out
+*.map
+*.d
+*.opt
+*.pp
+*.ilst
+*.xdl
+.settings/*.launch
+*.launch
+.launch/
+.launch*
+
+# Auto-generated index / cache
+.clangd
+*.idx
+
+# Simulator artifacts
+work/
+modelsim.ini
+*.wlf
+*.vcd
+
+# OS / editor junk
+*.tmp
+*.bak
+*~
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Office lock/temp files
+~$*
