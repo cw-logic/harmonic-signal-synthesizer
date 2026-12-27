@@ -54,7 +54,7 @@ The training task sheet (150-point rubric; the internal task document itself is 
 ### Signal Chain
 
 ```
-MSP430FR2355 @ 24.576 MHz (XT1)
+MSP430FR2355 @ 24.576 MHz (XT1 32.768 kHz × FLL 750)
    │
    ├─ SAC0 12-bit DAC  (P1.1, VREF = 2.5 V, TB2.1-triggered, Fs = 48 kHz)
    │      └─ 4096-pt dual-buffered wave table (ping/pong in FRAM, 16 KB)
@@ -89,7 +89,7 @@ MSP430FR2355 @ 24.576 MHz (XT1)
 | Key: select harmonic (1→9 cycle) | P2.2 | Falling-edge interrupt |
 | Key: phase mode | P2.4 | Falling-edge interrupt |
 | Key: amplitude mode | P2.5 | Falling-edge interrupt |
-| External crystal | P2.6 / P2.7 | XT1 24.576 MHz → SMCLK 24.576 MHz |
+| External crystal | P2.6 / P2.7 | XT1 32.768 kHz → FLL ×750 → SMCLK 24.576 MHz |
 
 > Note: comments in `external_control.h` list an older key mapping — the `PORT2_ISR` in `main.c` is authoritative (as tabulated above).
 
@@ -212,7 +212,7 @@ firmware/                      # TI CCS project for MSP430FR2355 (import & build
   external_control.c/.h        # encoder + 4 keys pin init
   screen_driver.c/.h           # UCA0 38400 8N1 + float/int-to-string helpers
   wave_table.h                 # SINE_LUT[4096], AMP_LUT[251], PHASE_LUT[36], PHASE_COMP_TABLE[91]
-  basic_function.c/.h          # XT1 24.576 MHz clock switch, GPIO init
+  basic_function.c/.h          # XT1 32.768 kHz → FLL 24.576 MHz clock switch, GPIO init
   lnk_msp430fr2355.cmd         # linker script (my_data → FRAM)
 hardware/
   simulation/                  # Multisim designs: offset circuit, Bessel LPF, π-attenuator, synthesis
