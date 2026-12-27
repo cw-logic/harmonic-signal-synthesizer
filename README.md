@@ -251,7 +251,7 @@ docs/
 
 ## Credits
 
-Designed, built, debugged and documented **individually by Caiwei Zhao (赵才威)** in spring 2026 (sophomore, second semester), as the Electronic Design Contest training task #13. Thanks to the supervising teacher 唐晓庆 (Tang Xiaoqing) for guidance.
+Designed, built, debugged and documented **individually by Caiwei Zhao (赵才威)** in spring 2026 (sophomore, second semester), as the Electronic Design Contest training task. Thanks to the supervising teacher 唐晓庆 (Tang Xiaoqing) for guidance.
 
 - Three lessons learned during this project (from the report): ① DAC ISR real-time 9-harmonic math → switch to precomputed dual-buffer tables; ② LF347 op-amp 3 MHz GBW constraint broke the first filter board; ③ JLCEDA relay symbol pins (COM/NO) did not match the physical part.
 
